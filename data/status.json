@@ -1,5 +1,5 @@
 {
- "generatedUtc": "2026-11-29T16:02:24Z",
+ "generatedUtc": "2026-11-30T16:02:37Z",
  "pipelines": [
   {
    "key": "tmdv",
@@ -10,10 +10,10 @@
    "preview": {
     "state": "in-sync",
     "note": "",
-    "checkedAt": "2026-11-29T16:03:51Z"
+    "checkedAt": "2026-11-30T16:06:16Z"
    },
    "heartbeat": "2026-11-29T11:10:40Z",
-   "heartbeatAgeDays": 0.2,
+   "heartbeatAgeDays": 1.2,
    "fresh": true,
    "manifestStamp": "2026-11-29T11:28:17Z",
    "nextFireUtc": "2026-12-06T11:00:00Z",
@@ -30,13 +30,13 @@
    "preview": {
     "state": "in-sync",
     "note": "",
-    "checkedAt": "2026-11-29T16:03:51Z"
+    "checkedAt": "2026-11-30T16:06:16Z"
    },
-   "heartbeat": "2026-11-23T15:47:30Z",
-   "heartbeatAgeDays": 6.0,
+   "heartbeat": "2026-11-30T15:47:22Z",
+   "heartbeatAgeDays": 0.0,
    "fresh": true,
-   "manifestStamp": "2026-11-23T15:56:56Z",
-   "nextFireUtc": "2026-11-30T15:45:00Z",
+   "manifestStamp": "2026-11-30T15:52:40Z",
+   "nextFireUtc": "2026-12-07T15:45:00Z",
    "band": "ok",
    "bandKind": "",
    "bandReason": ""
@@ -50,13 +50,13 @@
    "preview": {
     "state": "in-sync",
     "note": "",
-    "checkedAt": "2026-11-29T16:03:51Z"
+    "checkedAt": "2026-11-30T16:06:16Z"
    },
-   "heartbeat": "2026-11-23T14:05:00Z",
-   "heartbeatAgeDays": 6.1,
+   "heartbeat": "2026-11-30T14:03:56Z",
+   "heartbeatAgeDays": 0.1,
    "fresh": true,
-   "manifestStamp": "2026-11-23T14:20:00Z",
-   "nextFireUtc": "2026-11-30T14:00:00Z",
+   "manifestStamp": "2026-11-30T14:25:00Z",
+   "nextFireUtc": "2026-12-07T14:00:00Z",
    "band": "ok",
    "bandKind": "",
    "bandReason": ""
@@ -70,10 +70,10 @@
    "preview": {
     "state": "in-sync",
     "note": "",
-    "checkedAt": "2026-11-29T16:03:51Z"
+    "checkedAt": "2026-11-30T16:06:16Z"
    },
    "heartbeat": "2026-11-29T14:04:04Z",
-   "heartbeatAgeDays": 0.1,
+   "heartbeatAgeDays": 1.1,
    "fresh": true,
    "manifestStamp": "2026-11-29T14:16:09Z",
    "nextFireUtc": "2026-12-06T14:00:00Z",
@@ -90,10 +90,10 @@
    "preview": {
     "state": "in-sync",
     "note": "",
-    "checkedAt": "2026-11-29T16:03:51Z"
+    "checkedAt": "2026-11-30T16:06:16Z"
    },
    "heartbeat": "2026-11-28T04:09:03Z",
-   "heartbeatAgeDays": 1.5,
+   "heartbeatAgeDays": 2.5,
    "fresh": true,
    "manifestStamp": "2026-11-28T04:09:03.289Z",
    "nextFireUtc": "2026-12-01T04:00:00Z",
@@ -110,13 +110,13 @@
    "preview": {
     "state": "in-sync",
     "note": "",
-    "checkedAt": "2026-11-29T16:03:51Z"
+    "checkedAt": "2026-11-30T16:06:16Z"
    },
-   "heartbeat": "2026-11-23T01:05:00Z",
-   "heartbeatAgeDays": 6.6,
+   "heartbeat": "2026-11-30T01:02:08Z",
+   "heartbeatAgeDays": 0.6,
    "fresh": true,
    "manifestStamp": "2026-09-20T00:00:00Z",
-   "nextFireUtc": "2026-11-30T01:00:00Z",
+   "nextFireUtc": "2026-12-07T01:00:00Z",
    "band": "ok",
    "bandKind": "",
    "bandReason": ""
@@ -130,10 +130,10 @@
    "preview": {
     "state": "behind",
     "note": "artifact 2026-11-17T04:00:00Z, repo 2026-11-15T06:10:06Z - artifact ahead of repo",
-    "checkedAt": "2026-11-29T16:03:51Z"
+    "checkedAt": "2026-11-30T16:06:16Z"
    },
    "heartbeat": "2026-11-15T06:10:06Z",
-   "heartbeatAgeDays": 14.4,
+   "heartbeatAgeDays": 15.4,
    "fresh": true,
    "manifestStamp": "2026-11-15T06:10:06Z",
    "nextFireUtc": "2026-12-01T06:00:00Z",
@@ -150,10 +150,10 @@
    "preview": {
     "state": "in-sync",
     "note": "",
-    "checkedAt": "2026-11-29T16:03:51Z"
+    "checkedAt": "2026-11-30T16:06:16Z"
    },
    "heartbeat": "2026-11-02T01:04:10Z",
-   "heartbeatAgeDays": 27.6,
+   "heartbeatAgeDays": 28.6,
    "fresh": true,
    "manifestStamp": "2026-11-01T04:12:00Z",
    "nextFireUtc": "2026-12-01T03:00:00Z",
@@ -170,13 +170,13 @@
    "preview": {
     "state": "in-sync",
     "note": "no manifest, existence only",
-    "checkedAt": "2026-11-29T16:03:51Z"
+    "checkedAt": "2026-11-30T16:06:16Z"
    },
-   "heartbeat": "2026-11-28T16:02:56Z",
+   "heartbeat": "2026-11-29T16:02:24Z",
    "heartbeatAgeDays": 1.0,
    "fresh": true,
    "manifestStamp": null,
-   "nextFireUtc": "2026-11-30T16:00:00Z",
+   "nextFireUtc": "2026-12-01T16:00:00Z",
    "band": "ok",
    "bandKind": "",
    "bandReason": ""
@@ -194,11 +194,11 @@
   "diagnose": [],
   "backup": "ok"
  },
- "previewsCheckedAt": "2026-11-29T16:03:51Z",
+ "previewsCheckedAt": "2026-11-30T16:06:16Z",
  "backup": {
   "name": "Trade Journal Drive backup",
   "month": "2026-11",
   "state": "ok",
-  "checkedAt": "2026-11-29T16:03:51Z"
+  "checkedAt": "2026-11-30T16:06:20Z"
  }
 }

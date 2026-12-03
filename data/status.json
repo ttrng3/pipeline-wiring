@@ -1,5 +1,5 @@
 {
- "generatedUtc": "2026-12-02T16:04:06Z",
+ "generatedUtc": "2026-12-03T16:04:10Z",
  "pipelines": [
   {
    "key": "tmdv",
@@ -10,10 +10,10 @@
    "preview": {
     "state": "in-sync",
     "note": "",
-    "checkedAt": "2026-12-02T16:04:26Z"
+    "checkedAt": "2026-12-03T16:04:37Z"
    },
    "heartbeat": "2026-11-29T11:10:40Z",
-   "heartbeatAgeDays": 3.2,
+   "heartbeatAgeDays": 4.2,
    "fresh": true,
    "manifestStamp": "2026-11-29T11:28:17Z",
    "nextFireUtc": "2026-12-06T11:00:00Z",
@@ -30,10 +30,10 @@
    "preview": {
     "state": "in-sync",
     "note": "",
-    "checkedAt": "2026-12-02T16:04:26Z"
+    "checkedAt": "2026-12-03T16:04:37Z"
    },
    "heartbeat": "2026-11-30T15:47:22Z",
-   "heartbeatAgeDays": 2.0,
+   "heartbeatAgeDays": 3.0,
    "fresh": true,
    "manifestStamp": "2026-11-30T15:52:40Z",
    "nextFireUtc": "2026-12-07T15:45:00Z",
@@ -50,10 +50,10 @@
    "preview": {
     "state": "in-sync",
     "note": "",
-    "checkedAt": "2026-12-02T16:04:26Z"
+    "checkedAt": "2026-12-03T16:04:37Z"
    },
    "heartbeat": "2026-11-30T14:03:56Z",
-   "heartbeatAgeDays": 2.1,
+   "heartbeatAgeDays": 3.1,
    "fresh": true,
    "manifestStamp": "2026-11-30T14:25:00Z",
    "nextFireUtc": "2026-12-07T14:00:00Z",
@@ -70,10 +70,10 @@
    "preview": {
     "state": "in-sync",
     "note": "",
-    "checkedAt": "2026-12-02T16:04:26Z"
+    "checkedAt": "2026-12-03T16:04:37Z"
    },
    "heartbeat": "2026-11-29T14:04:04Z",
-   "heartbeatAgeDays": 3.1,
+   "heartbeatAgeDays": 4.1,
    "fresh": true,
    "manifestStamp": "2026-11-29T14:16:09Z",
    "nextFireUtc": "2026-12-06T14:00:00Z",
@@ -90,13 +90,13 @@
    "preview": {
     "state": "in-sync",
     "note": "",
-    "checkedAt": "2026-12-02T16:04:26Z"
+    "checkedAt": "2026-12-03T16:04:37Z"
    },
-   "heartbeat": "2026-12-02T04:09:19Z",
+   "heartbeat": "2026-12-03T04:10:38Z",
    "heartbeatAgeDays": 0.5,
    "fresh": true,
    "manifestStamp": "2026-12-02T04:09:19.191Z",
-   "nextFireUtc": "2026-12-03T04:00:00Z",
+   "nextFireUtc": "2026-12-04T04:00:00Z",
    "band": "ok",
    "bandKind": "",
    "bandReason": ""
@@ -110,10 +110,10 @@
    "preview": {
     "state": "in-sync",
     "note": "",
-    "checkedAt": "2026-12-02T16:04:26Z"
+    "checkedAt": "2026-12-03T16:04:37Z"
    },
    "heartbeat": "2026-11-30T01:02:08Z",
-   "heartbeatAgeDays": 2.6,
+   "heartbeatAgeDays": 3.6,
    "fresh": true,
    "manifestStamp": "2026-09-20T00:00:00Z",
    "nextFireUtc": "2026-12-07T01:00:00Z",
@@ -130,10 +130,10 @@
    "preview": {
     "state": "in-sync",
     "note": "",
-    "checkedAt": "2026-12-02T16:04:26Z"
+    "checkedAt": "2026-12-03T16:04:37Z"
    },
    "heartbeat": "2026-12-01T06:08:33Z",
-   "heartbeatAgeDays": 1.4,
+   "heartbeatAgeDays": 2.4,
    "fresh": true,
    "manifestStamp": "2026-12-01T06:20:52Z",
    "nextFireUtc": "2026-12-15T06:00:00Z",
@@ -150,10 +150,10 @@
    "preview": {
     "state": "in-sync",
     "note": "",
-    "checkedAt": "2026-12-02T16:04:26Z"
+    "checkedAt": "2026-12-03T16:04:37Z"
    },
    "heartbeat": "2026-12-01T03:19:45Z",
-   "heartbeatAgeDays": 1.5,
+   "heartbeatAgeDays": 2.5,
    "fresh": true,
    "manifestStamp": "2026-12-01T03:19:45Z",
    "nextFireUtc": "2027-01-01T03:00:00Z",
@@ -170,13 +170,13 @@
    "preview": {
     "state": "in-sync",
     "note": "no manifest, existence only",
-    "checkedAt": "2026-12-02T16:04:26Z"
+    "checkedAt": "2026-12-03T16:04:37Z"
    },
-   "heartbeat": "2026-12-01T16:02:39Z",
+   "heartbeat": "2026-12-02T16:04:06Z",
    "heartbeatAgeDays": 1.0,
    "fresh": true,
    "manifestStamp": null,
-   "nextFireUtc": "2026-12-03T16:00:00Z",
+   "nextFireUtc": "2026-12-04T16:00:00Z",
    "band": "ok",
    "bandKind": "",
    "bandReason": ""
@@ -192,11 +192,11 @@
   "diagnose": [],
   "backup": "not-due"
  },
- "previewsCheckedAt": "2026-12-02T16:04:26Z",
+ "previewsCheckedAt": "2026-12-03T16:04:37Z",
  "backup": {
   "name": "Trade Journal Drive backup",
   "month": "2026-12",
   "state": "not-due",
-  "checkedAt": "2026-12-02T16:04:26Z"
+  "checkedAt": "2026-12-03T16:04:37Z"
  }
 }

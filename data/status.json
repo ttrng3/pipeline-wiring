@@ -1,5 +1,5 @@
 {
- "generatedUtc": "2026-12-30T16:04:18Z",
+ "generatedUtc": "2026-12-31T16:02:04Z",
  "pipelines": [
   {
    "key": "tmdv",
@@ -10,10 +10,10 @@
    "preview": {
     "state": "in-sync",
     "note": "",
-    "checkedAt": "2026-12-30T16:04:43Z"
+    "checkedAt": "2026-12-31T16:03:44Z"
    },
    "heartbeat": "2026-12-27T11:10:53Z",
-   "heartbeatAgeDays": 3.2,
+   "heartbeatAgeDays": 4.2,
    "fresh": true,
    "manifestStamp": "2026-12-27T11:29:41Z",
    "nextFireUtc": "2027-01-03T11:00:00Z",
@@ -30,10 +30,10 @@
    "preview": {
     "state": "in-sync",
     "note": "",
-    "checkedAt": "2026-12-30T16:04:43Z"
+    "checkedAt": "2026-12-31T16:03:44Z"
    },
    "heartbeat": "2026-12-28T15:52:14Z",
-   "heartbeatAgeDays": 2.0,
+   "heartbeatAgeDays": 3.0,
    "fresh": true,
    "manifestStamp": "2026-12-28T15:51:36Z",
    "nextFireUtc": "2027-01-04T15:45:00Z",
@@ -50,10 +50,10 @@
    "preview": {
     "state": "in-sync",
     "note": "",
-    "checkedAt": "2026-12-30T16:04:43Z"
+    "checkedAt": "2026-12-31T16:03:44Z"
    },
    "heartbeat": "2026-12-28T14:03:38Z",
-   "heartbeatAgeDays": 2.1,
+   "heartbeatAgeDays": 3.1,
    "fresh": true,
    "manifestStamp": "2026-12-28T14:13:27Z",
    "nextFireUtc": "2027-01-04T14:00:00Z",
@@ -70,10 +70,10 @@
    "preview": {
     "state": "in-sync",
     "note": "",
-    "checkedAt": "2026-12-30T16:04:43Z"
+    "checkedAt": "2026-12-31T16:03:44Z"
    },
    "heartbeat": "2026-12-27T14:03:01Z",
-   "heartbeatAgeDays": 3.1,
+   "heartbeatAgeDays": 4.1,
    "fresh": true,
    "manifestStamp": "2026-12-20T14:14:56Z",
    "nextFireUtc": "2027-01-03T14:00:00Z",
@@ -90,13 +90,13 @@
    "preview": {
     "state": "in-sync",
     "note": "",
-    "checkedAt": "2026-12-30T16:04:43Z"
+    "checkedAt": "2026-12-31T16:03:44Z"
    },
-   "heartbeat": "2026-12-30T04:08:41Z",
+   "heartbeat": "2026-12-31T04:08:51Z",
    "heartbeatAgeDays": 0.5,
    "fresh": true,
-   "manifestStamp": "2026-12-30T04:08:41.986Z",
-   "nextFireUtc": "2026-12-31T04:00:00Z",
+   "manifestStamp": "2026-12-31T04:08:51.372Z",
+   "nextFireUtc": "2027-01-01T04:00:00Z",
    "band": "ok",
    "bandKind": "",
    "bandReason": ""
@@ -110,16 +110,16 @@
    "preview": {
     "state": "in-sync",
     "note": "",
-    "checkedAt": "2026-12-30T16:04:43Z"
+    "checkedAt": "2026-12-31T16:03:44Z"
    },
    "heartbeat": "2026-12-17T06:50:25Z",
-   "heartbeatAgeDays": 13.4,
+   "heartbeatAgeDays": 14.4,
    "fresh": false,
    "manifestStamp": "2026-09-20T00:00:00Z",
    "nextFireUtc": "2027-01-04T01:00:00Z",
    "band": "diagnose",
    "bandKind": "stale",
-   "bandReason": "heartbeat is 13.4d old; its watchdog is 9d"
+   "bandReason": "heartbeat is 14.4d old; its watchdog is 9d"
   },
   {
    "key": "ops-dashboard",
@@ -130,10 +130,10 @@
    "preview": {
     "state": "behind",
     "note": "artifact ahead of repo",
-    "checkedAt": "2026-12-30T16:04:43Z"
+    "checkedAt": "2026-12-31T16:03:44Z"
    },
    "heartbeat": "2026-12-15T06:07:36Z",
-   "heartbeatAgeDays": 15.4,
+   "heartbeatAgeDays": 16.4,
    "fresh": true,
    "manifestStamp": "2026-12-15T06:24:41Z",
    "nextFireUtc": "2027-01-01T06:00:00Z",
@@ -150,10 +150,10 @@
    "preview": {
     "state": "in-sync",
     "note": "",
-    "checkedAt": "2026-12-30T16:04:43Z"
+    "checkedAt": "2026-12-31T16:03:44Z"
    },
    "heartbeat": "2026-12-01T03:19:45Z",
-   "heartbeatAgeDays": 29.5,
+   "heartbeatAgeDays": 30.5,
    "fresh": true,
    "manifestStamp": "2026-12-01T03:19:45Z",
    "nextFireUtc": "2027-01-01T03:00:00Z",
@@ -170,13 +170,13 @@
    "preview": {
     "state": "in-sync",
     "note": "no manifest, existence only",
-    "checkedAt": "2026-12-30T16:04:43Z"
+    "checkedAt": "2026-12-31T16:03:44Z"
    },
-   "heartbeat": "2026-12-29T16:02:17Z",
+   "heartbeat": "2026-12-30T16:04:18Z",
    "heartbeatAgeDays": 1.0,
    "fresh": true,
    "manifestStamp": null,
-   "nextFireUtc": "2026-12-31T16:00:00Z",
+   "nextFireUtc": "2027-01-01T16:00:00Z",
    "band": "ok",
    "bandKind": "",
    "bandReason": ""
@@ -198,11 +198,11 @@
   ],
   "backup": "missing"
  },
- "previewsCheckedAt": "2026-12-30T16:04:43Z",
+ "previewsCheckedAt": "2026-12-31T16:03:44Z",
  "backup": {
   "name": "Trade Journal Drive backup",
   "month": "2026-12",
   "state": "missing",
-  "checkedAt": "2026-12-30T16:04:43Z"
+  "checkedAt": "2026-12-31T16:03:44Z"
  }
 }
